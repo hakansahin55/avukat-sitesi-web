@@ -1,3 +1,5 @@
+export const revalidate = 0; // Bu satır sayfanın her seferinde güncellenmesini sağlar
+
 import { client } from "@/lib/sanity";
 
 export default async function Duyurular() {
